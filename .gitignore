@@ -1,0 +1,5 @@
+# Generated data files
+data/
+__pycache__/
+*.pyc
+.streamlit/
